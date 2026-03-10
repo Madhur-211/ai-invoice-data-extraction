@@ -3,6 +3,9 @@ const cors = require("cors");
 const extractRoutes = require("./routes/extract.routes");
 
 const app = express();
+const path = require("path");
+
+app.use(express.static(path.join(__dirname, "../frontend")));
 
 app.use(cors());
 app.use(express.json());

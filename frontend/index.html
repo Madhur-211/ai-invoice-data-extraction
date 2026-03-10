@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>AI Invoice Extractor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>AI Invoice Data Extraction</h1>
+
+      <div id="dropZone" class="drop-zone">
+        <p>Drag & Drop Invoice Here</p>
+        <p>or</p>
+        <input type="file" id="fileInput" />
+        <button onclick="uploadFile()">Extract Data</button>
+      </div>
+
+      <div id="loading" class="loading hidden">Processing invoice...</div>
+
+      <h2>Extracted Result</h2>
+
+      <pre id="result"></pre>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
